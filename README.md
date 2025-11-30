@@ -1,4 +1,4 @@
-🛍️ Vente Accessoires Chic - E-commerce
+# 🛍️ Vente Accessoires Chic - E-commerce
 
 ## 📖 Description
 Plateforme e-commerce élégante pour la vente d'accessoires de mode (sacs, bijoux, chaussures, montres, makeup tools, etc.)
