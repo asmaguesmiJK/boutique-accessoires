@@ -1,15 +1,26 @@
-# 🛍️ Boutique Accessoires - E-commerce
+🛍️ Vente Accessoires Chic - E-commerce
 
-Site e-commerce développé avec Laravel pour la vente d'accessoires.
+## 📖 Description
+Plateforme e-commerce élégante pour la vente d'accessoires de mode (sacs, bijoux, chaussures, montres, makeup tools, etc.)
 
-## 🚀 Installation
+## ✨ Fonctionnalités
+- 🛒 Panier d'achat
+- 🔍 Système de recherche intelligent
+- 👤 Authentification utilisateur
+- 👑 Panel administrateur
+- 💳 Gestion des commandes
+- 📱 Design responsive (Tailwind CSS)
+- 🎨 Interface moderne et élégante
 
-1. Cloner le projet
-2. Copier `.env.example` vers `.env`
-3. `composer install`
-4. `php artisan key:generate`
-5. `php artisan migrate`
-6. `php artisan serve`
+## 🛠️ Technologies utilisées
+- **Backend**: Laravel 10+
+- **Frontend**: Tailwind CSS, JavaScript
+- **Base de données**: MySQL
+- **Conteneurisation**: Docker
 
-## 📧 Contact
-Votre nom - votre.email@example.com
+## 📦 Installation avec Docker
+
+### Prérequis
+- Docker installé
+- Docker Compose installé
+- Git installé
